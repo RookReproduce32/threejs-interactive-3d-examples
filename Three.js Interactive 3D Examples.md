@@ -157,7 +157,7 @@ Whether you're building a product configurator, a data visualization, a game pro
 
 <div align="center">
 
-[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-000000?style=for-the-badge&logo=threedotjs&logoColor=white&labelColor=111827)](https://share.google/WBcN5Jadl07rfcm43)
+[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-000000?style=for-the-badge&logo=threedotjs&logoColor=white&labelColor=111827)](https://share.google/rGryQA6KLsDlL2681)
 
 </div>
 
@@ -173,7 +173,7 @@ Click below to reach the instructions portal:
 
 <br>
 
-[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-7C3AED?style=for-the-badge&logo=threedotjs&logoColor=white&labelColor=4C1D95)](https://share.google/WBcN5Jadl07rfcm43)
+[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-7C3AED?style=for-the-badge&logo=threedotjs&logoColor=white&labelColor=4C1D95)](https://share.google/rGryQA6KLsDlL2681)
 
 <br>
 
@@ -218,7 +218,7 @@ Navigate to **http://localhost:3000/examples/basics/01-cube.html**.
 
 <div align="center">
 
-[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-990000?style=for-the-badge&logo=webgl&logoColor=white&labelColor=7F1D1D)](https://share.google/WBcN5Jadl07rfcm43)
+[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-990000?style=for-the-badge&logo=webgl&logoColor=white&labelColor=7F1D1D)](https://share.google/rGryQA6KLsDlL2681)
 
 </div>
 
@@ -521,7 +521,7 @@ GitHub Pages, Netlify, Vercel — all work.
 
 ### 🌟 Found This Guide Helpful?
 
-[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-16A34A?style=for-the-badge&logo=threedotjs&logoColor=white&labelColor=14532D)](https://share.google/WBcN5Jadl07rfcm43)
+[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-16A34A?style=for-the-badge&logo=threedotjs&logoColor=white&labelColor=14532D)](https://share.google/rGryQA6KLsDlL2681)
 
 **⭐ Star this repository if it helped! ⭐**
 
